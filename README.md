@@ -9,7 +9,7 @@ Site static, fără framework și fără proces de build. GitHub Pages poate ser
 4. Verifică `https://alextiny.github.io/mig-irp/` după publicare.
 
 ## Notă importantă
-Logo-ul `assets/img/brand-concept.svg` este un **concept**, nu un logo oficial confirmat. Înlocuiește-l cu identitatea originală când este disponibilă. Fotografia principală este generată original. Notele interne și imaginea de referință nu se mai publică în repository (folderul `docs/` a fost eliminat).
+Logo-ul `assets/img/brand-logo.svg` (și varianta `brand-logo-dark.svg`) e redesenat vectorial după referința aprobată; e aplicat și pe casca din fotografia principală. Notele interne nu se publică (folderul `docs/` a fost eliminat).
 
 ## Conținut
 - 3 categorii principale: SSM (7 servicii), SU (4), RSVTI (3)
