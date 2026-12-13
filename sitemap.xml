@@ -1,1 +1,31 @@
-<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://migirp.ro/contact.html</loc></url><url><loc>https://migirp.ro/despre.html</loc></url><url><loc>https://migirp.ro/index.html</loc></url><url><loc>https://migirp.ro/legal/confidentialitate.html</loc></url><url><loc>https://migirp.ro/legal/termeni.html</loc></url><url><loc>https://migirp.ro/servicii/index.html</loc></url><url><loc>https://migirp.ro/resurse/evacuare-clara.html</loc></url><url><loc>https://migirp.ro/resurse/ssm-preventie.html</loc></url><url><loc>https://migirp.ro/resurse/index.html</loc></url><url><loc>https://migirp.ro/resurse/evidente-iscir.html</loc></url><url><loc>https://migirp.ro/servicii/rsvti/personal-deservire.html</loc></url><url><loc>https://migirp.ro/servicii/rsvti/instalatii-presiune.html</loc></url><url><loc>https://migirp.ro/servicii/rsvti/index.html</loc></url><url><loc>https://migirp.ro/servicii/rsvti/instalatii-ridicat.html</loc></url><url><loc>https://migirp.ro/servicii/ssm/instructiuni-proprii.html</loc></url><url><loc>https://migirp.ro/servicii/ssm/tematici-instruire.html</loc></url><url><loc>https://migirp.ro/servicii/ssm/evaluarea-riscurilor.html</loc></url><url><loc>https://migirp.ro/servicii/ssm/semnalizare-securitate.html</loc></url><url><loc>https://migirp.ro/servicii/ssm/index.html</loc></url><url><loc>https://migirp.ro/servicii/ssm/evenimente-munca.html</loc></url><url><loc>https://migirp.ro/servicii/ssm/decizii-organizare.html</loc></url><url><loc>https://migirp.ro/servicii/ssm/plan-prevenire-protectie.html</loc></url><url><loc>https://migirp.ro/servicii/su/instructiuni-su.html</loc></url><url><loc>https://migirp.ro/servicii/su/tematici-instruire-su.html</loc></url><url><loc>https://migirp.ro/servicii/su/index.html</loc></url><url><loc>https://migirp.ro/servicii/su/documente-organizare-su.html</loc></url><url><loc>https://migirp.ro/servicii/su/exercitii-evacuare.html</loc></url></urlset>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://migirp.ro/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://migirp.ro/contact.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://migirp.ro/despre.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://migirp.ro/zone-deservite.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://migirp.ro/legal/confidentialitate.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://migirp.ro/legal/termeni.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://migirp.ro/resurse/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://migirp.ro/resurse/evacuare-clara.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://migirp.ro/resurse/evidente-iscir.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://migirp.ro/resurse/ssm-preventie.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://migirp.ro/servicii/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://migirp.ro/servicii/rsvti/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://migirp.ro/servicii/rsvti/instalatii-presiune.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://migirp.ro/servicii/rsvti/instalatii-ridicat.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://migirp.ro/servicii/rsvti/personal-deservire.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://migirp.ro/servicii/ssm/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://migirp.ro/servicii/ssm/decizii-organizare.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://migirp.ro/servicii/ssm/evaluarea-riscurilor.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://migirp.ro/servicii/ssm/evenimente-munca.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://migirp.ro/servicii/ssm/instructiuni-proprii.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://migirp.ro/servicii/ssm/plan-prevenire-protectie.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://migirp.ro/servicii/ssm/semnalizare-securitate.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://migirp.ro/servicii/ssm/tematici-instruire.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://migirp.ro/servicii/su/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://migirp.ro/servicii/su/documente-organizare-su.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://migirp.ro/servicii/su/exercitii-evacuare.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://migirp.ro/servicii/su/instructiuni-su.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://migirp.ro/servicii/su/tematici-instruire-su.html</loc><lastmod>2026-12-14</lastmod></url>
+</urlset>

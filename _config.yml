@@ -1,0 +1,6 @@
+# GitHub Pages (Jekyll) – fișierele HTML fără front matter sunt copiate neschimbate.
+# Nu publicăm fișierele interne.
+exclude:
+  - README.md
+  - CNAME_NOTES
+include: []
