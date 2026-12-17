@@ -1,7 +1,7 @@
 /* MIG IRP – consimțământ cookie + Google Analytics 4 (Consent Mode v2).
    Setați aici ID-ul de măsurare GA4 (Admin → Fluxuri de date → Web). Cât timp rămâne
    valoarea implicită, Google Analytics NU se încarcă (bannerul funcționează în continuare). */
-const GA_ID = 'G-XXXXXXXXXX';
+const GA_ID = 'G-Z8H3CCPEZX';
 
 (() => {
   'use strict';
